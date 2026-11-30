@@ -29,7 +29,7 @@ I build reporting systems from scratch: invoices, statements of account, managem
 
 ## 🎓 Education & certifications
 
-- MSc Statistics, Imo State University · B.Tech Statistics, Federal University of Technology Akure
+- B.Tech Statistics, Federal University of Technology Akure
 - Business Intelligence & Data Analyst (BIDA)™, Corporate Finance Institute
 - SQL Server Reporting Services (SSRS) · Power BI Essential Training · MySQL for Data Analytics & BI
 
